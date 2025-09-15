@@ -20,12 +20,12 @@ const scheduleData: DaySchedule[] = [
       { name: "Renungan Pagi", teacher: "", room: "", time: "06.30 - 06.50" },
       { name: "Bahasa Indonesia", teacher: "", room: "", time: "06.50 - 07.35" },
       { name: "Bahasa Indonesia", teacher: "", room: "", time: "07.35 - 08.20" },
-      { name: "Sejarah", teacher: "", room: "", time: "08.20 - 09.05" },
+      { name: "Matematika Wajib", teacher: "", room: "", time: "08.20 - 09.05" },
       { name: "Istirahat", teacher: "", room: "", time: "09.05 - 09.35" },
       { name: "PJOK", teacher: "", room: "", time: "09.35 - 10.20" },
       { name: "PJOK", teacher: "", room: "", time: "10.20 - 11.05" },
       { name: "PJOK", teacher: "", room: "", time: "11.05 - 11.50" },
-      { name: "Bahasa Inggris", teacher: "", room: "", time: "11.50 - 12.35" },
+      { name: "Sejarah Wajib", teacher: "", room: "", time: "11.50 - 12.35" },
       { name: "Istirahat", teacher: "", room: "", time: "12.35 - 13.05" },
       { name: "Mandarin", teacher: "", room: "", time: "13.05 - 13.50" },
       { name: "Native", teacher: "", room: "", time: "13.50 - 14.35" },
@@ -193,13 +193,13 @@ const Schedule = () => {
             <CardContent className="space-y-2">
               <div className="text-left space-y-1">
                 <div className="text-lg">
-                  <span className="font-medium">• Lagu, Doa : </span>
+                  <span className="font-medium">• Lagu, Doa : Lovely</span>
                 </div>
                 <div className="text-lg">
-                  <span className="font-medium">• Renungan, Doa : </span>
+                  <span className="font-medium">• Renungan, Doa : Dicko Samuel</span>
                 </div>
                 <div className="text-lg">
-                  <span className="font-medium">• Doa Pulang : </span>
+                  <span className="font-medium">• Doa Pulang : Elma</span>
                 </div>
               </div>
             </CardContent>
